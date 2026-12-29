@@ -29,6 +29,8 @@
         .info p { font-size: 0.8rem; color: #555; text-transform: uppercase; letter-spacing: 1px; font-weight: 600; }
     
 *{box-sizing:border-box}.container{margin:55px auto;padding:0 5%}h1{margin:0 0 55px}.scrapbook{column-count:auto;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px;align-items:stretch}.item{display:flex;flex-direction:column;margin:0;width:100%;min-width:0;padding:12px}.item::before{height:17px;width:58px;top:-7px}.art-preview{display:block;aspect-ratio:4/3;background:#f8f4eb;overflow:hidden}.art-preview img{width:100%;height:100%;object-fit:contain;display:block}.info{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:15px 4px 8px}.info h3{font-size:1.25rem}.info p{font-size:.68rem;line-height:1.4;margin:4px 0 0}.art-preview:focus-visible{outline:2px solid var(--sage);outline-offset:3px}@media(max-width:1000px){.scrapbook{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}}@media(max-width:540px){.scrapbook{grid-template-columns:1fr;gap:24px}.container{max-width:420px}.item{padding:10px}}
+
+h1{margin-bottom:18px}.commission-intro{text-align:center;max-width:610px;margin:0 auto 50px;color:var(--dark);padding:0 8px}.commission-intro p{font-size:.95rem;line-height:1.75;margin:0 0 18px}.commission-btn{display:inline-block;background:var(--dark);color:#fff;text-decoration:none;font-size:.85rem;font-weight:600;letter-spacing:.03em;padding:13px 22px;transition:background .2s,color .2s}.commission-btn:hover,.commission-btn:focus-visible{background:var(--pink);color:var(--dark)}
 </style>
 </head>
 <body>
@@ -37,6 +39,7 @@
     </nav>
     <div class="container">
         <h1>Original Works</h1>
+        <section class="commission-intro" aria-label="Custom art commissions"><p>I love bringing other people’s ideas to life through art. If you have something in mind, I’d love to create a custom piece for you in the medium that best suits your vision.</p><a href="contact.html" class="commission-btn">Inquire about a commission →</a></section>
         <div class="scrapbook">
             <div class="item"><a class="art-preview" href="art1.jpg" target="_blank" rel="noopener" aria-label="View Girl to Woman at full size"><img src="art1.jpg" alt="Girl to Woman" loading="lazy"></a><div class="info"><h3>Girl to Woman</h3><p>Black Pen on Cardstock, 2023</p></div></div>
             <div class="item"><a class="art-preview" href="art2.jpg" target="_blank" rel="noopener" aria-label="View Woman in a Man at full size"><img src="art2.jpg" alt="Woman in a Man" loading="lazy"></a><div class="info"><h3>Woman in a Man</h3><p>Charcoal, 2023</p></div></div>
