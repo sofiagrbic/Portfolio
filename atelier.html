@@ -27,7 +27,9 @@
         .info { padding: 25px 10px; text-align: center; }
         .info h3 { font-family: 'Bodoni Moda'; font-style: italic; font-size: 1.5rem; margin: 0 0 8px 0; font-weight: 700; }
         .info p { font-size: 0.8rem; color: #555; text-transform: uppercase; letter-spacing: 1px; font-weight: 600; }
-    </style>
+    
+*{box-sizing:border-box}.container{margin:55px auto;padding:0 5%}h1{margin:0 0 55px}.scrapbook{column-count:auto;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px;align-items:stretch}.item{display:flex;flex-direction:column;margin:0;width:100%;min-width:0;padding:12px}.item::before{height:17px;width:58px;top:-7px}.art-preview{display:block;aspect-ratio:4/3;background:#f8f4eb;overflow:hidden}.art-preview img{width:100%;height:100%;object-fit:contain;display:block}.info{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:15px 4px 8px}.info h3{font-size:1.25rem}.info p{font-size:.68rem;line-height:1.4;margin:4px 0 0}.art-preview:focus-visible{outline:2px solid var(--sage);outline-offset:3px}@media(max-width:1000px){.scrapbook{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}}@media(max-width:540px){.scrapbook{grid-template-columns:1fr;gap:24px}.container{max-width:420px}.item{padding:10px}}
+</style>
 </head>
 <body>
     <nav>
@@ -36,18 +38,18 @@
     <div class="container">
         <h1>Original Works</h1>
         <div class="scrapbook">
-            <div class="item"><img src="art1.jpg"><div class="info"><h3>Girl to Woman</h3><p>Black Pen on Cardstock, 2023</p></div></div>
-            <div class="item"><img src="art2.jpg"><div class="info"><h3>Woman in a Man</h3><p>Charcoal, 2023</p></div></div>
-            <div class="item"><img src="art3.jpg"><div class="info"><h3>Cyclical</h3><p>Paint Markers, 2024</p></div></div>
-            <div class="item"><img src="art4.jpg"><div class="info"><h3>Flattery</h3><p>Black Pen, 2026 Commission</p></div></div>
-            <div class="item"><img src="art5.jpg"><div class="info"><h3>Hare Over Hair</h3><p>Marker & Pen, 2026 Commission</p></div></div>
-            <div class="item"><img src="art6.jpg"><div class="info"><h3>Wine & Dine Shrine</h3><p>Oil Pastel, 2026</p></div></div>
-            <div class="item"><img src="art7.jpg"><div class="info"><h3>Fan Favorite</h3><p>Marker & Pen, 2026 Commission</p></div></div>
-            <div class="item"><img src="art8.jpg"><div class="info"><h3>Pink Ferrari</h3><p>Paint Marker, Sharpie, 2025</p></div></div>
-            <div class="item"><img src="art9.jpg"><div class="info"><h3>A Bold Perspective</h3><p>Chalk Pastels & Marker, 2026</p></div></div>
-            <div class="item"><img src="art10.jpg"><div class="info"><h3>Girl Meets World</h3><p>Mixed Media, 2024</p></div></div>
-            <div class="item"><img src="art11.jpg"><div class="info"><h3>For Grace</h3><p>Pencil, 2022</p></div></div>
-            <div class="item"><img src="art12.jpg"><div class="info"><h3>Dreamscape</h3><p>Chalk Pastel, 2022</p></div></div>
+            <div class="item"><a class="art-preview" href="art1.jpg" target="_blank" rel="noopener" aria-label="View Girl to Woman at full size"><img src="art1.jpg" alt="Girl to Woman" loading="lazy"></a><div class="info"><h3>Girl to Woman</h3><p>Black Pen on Cardstock, 2023</p></div></div>
+            <div class="item"><a class="art-preview" href="art2.jpg" target="_blank" rel="noopener" aria-label="View Woman in a Man at full size"><img src="art2.jpg" alt="Woman in a Man" loading="lazy"></a><div class="info"><h3>Woman in a Man</h3><p>Charcoal, 2023</p></div></div>
+            <div class="item"><a class="art-preview" href="art3.jpg" target="_blank" rel="noopener" aria-label="View Cyclical at full size"><img src="art3.jpg" alt="Cyclical" loading="lazy"></a><div class="info"><h3>Cyclical</h3><p>Paint Markers, 2024</p></div></div>
+            <div class="item"><a class="art-preview" href="art4.jpg" target="_blank" rel="noopener" aria-label="View Flattery at full size"><img src="art4.jpg" alt="Flattery" loading="lazy"></a><div class="info"><h3>Flattery</h3><p>Black Pen, 2026 Commission</p></div></div>
+            <div class="item"><a class="art-preview" href="art5.jpg" target="_blank" rel="noopener" aria-label="View Hare Over Hair at full size"><img src="art5.jpg" alt="Hare Over Hair" loading="lazy"></a><div class="info"><h3>Hare Over Hair</h3><p>Marker & Pen, 2026 Commission</p></div></div>
+            <div class="item"><a class="art-preview" href="art6.jpg" target="_blank" rel="noopener" aria-label="View Wine & Dine Shrine at full size"><img src="art6.jpg" alt="Wine & Dine Shrine" loading="lazy"></a><div class="info"><h3>Wine & Dine Shrine</h3><p>Oil Pastel, 2026</p></div></div>
+            <div class="item"><a class="art-preview" href="art7.jpg" target="_blank" rel="noopener" aria-label="View Fan Favorite at full size"><img src="art7.jpg" alt="Fan Favorite" loading="lazy"></a><div class="info"><h3>Fan Favorite</h3><p>Marker & Pen, 2026 Commission</p></div></div>
+            <div class="item"><a class="art-preview" href="art8.jpg" target="_blank" rel="noopener" aria-label="View Pink Ferrari at full size"><img src="art8.jpg" alt="Pink Ferrari" loading="lazy"></a><div class="info"><h3>Pink Ferrari</h3><p>Paint Marker, Sharpie, 2025</p></div></div>
+            <div class="item"><a class="art-preview" href="art9.jpg" target="_blank" rel="noopener" aria-label="View A Bold Perspective at full size"><img src="art9.jpg" alt="A Bold Perspective" loading="lazy"></a><div class="info"><h3>A Bold Perspective</h3><p>Chalk Pastels & Marker, 2026</p></div></div>
+            <div class="item"><a class="art-preview" href="art10.jpg" target="_blank" rel="noopener" aria-label="View Girl Meets World at full size"><img src="art10.jpg" alt="Girl Meets World" loading="lazy"></a><div class="info"><h3>Girl Meets World</h3><p>Mixed Media, 2024</p></div></div>
+            <div class="item"><a class="art-preview" href="art11.jpg" target="_blank" rel="noopener" aria-label="View For Grace at full size"><img src="art11.jpg" alt="For Grace" loading="lazy"></a><div class="info"><h3>For Grace</h3><p>Pencil, 2022</p></div></div>
+            <div class="item"><a class="art-preview" href="dreamscape.webp" target="_blank" rel="noopener" aria-label="View Dreamscape at full size"><img src="dreamscape.webp" alt="Dreamscape" loading="lazy"></a><div class="info"><h3>Dreamscape</h3><p>Chalk Pastel, 2022</p></div></div>
         </div>
     </div>
 </body>
