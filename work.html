@@ -25,46 +25,85 @@
             .exp-row, .exp-row:nth-child(even) { flex-direction: column; text-align: center; gap: 30px; }
             .exp-text { width: 100%; box-sizing: border-box; }
         }
+    
+        html{scroll-behavior:smooth;scroll-padding-top:96px}nav{flex-wrap:wrap}
+        .work-intro{padding:75px 5% 10px;text-align:center;max-width:900px;margin:auto}
+        .work-intro h1{font-family:'Pinyon Script',cursive;font-size:clamp(4.8rem,11vw,8.5rem);font-weight:400;margin:0;line-height:1.15}
+        .work-intro p{max-width:620px;margin:12px auto 22px}
+        .jump{display:flex;justify-content:center;flex-wrap:wrap;gap:12px 25px}.jump a,.work-chapter a{color:inherit;text-underline-offset:4px;font-size:.88rem}
+        .exp-text,.exp-collage{min-width:0;box-sizing:border-box}.exp-collage{max-width:52%;height:auto;object-fit:contain}
+        .role{font-size:.75rem;letter-spacing:.1em;text-transform:uppercase;line-height:1.45;color:#665d42;margin:15px 0}
+        .work-chapter{max-width:1120px;padding:65px 5%;margin:40px auto;border-top:1px solid #b6b29a}
+        .work-chapter h2{font-size:clamp(3rem,7vw,5rem);font-weight:400;margin-bottom:35px}
+        .chapter-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:40px 50px}
+        .chapter-grid article{padding:24px 0;border-top:1px solid #b6b29a}
+        .chapter-grid h3{font-family:'Bodoni Moda',Georgia,serif;font-size:clamp(1.6rem,2.6vw,2.5rem);font-weight:400;font-style:italic;margin:10px 0;line-height:1.18}
+        .chapter-grid .metric{font-weight:600;color:#744961;font-size:.88rem}.milestones{background:var(--beige);padding:60px 5%}
+        .work-end{text-align:center;margin:50px 0 0}
+        a:focus-visible{outline:2px solid #a44e79;outline-offset:4px}
+        @media(max-width:900px){.exp-collage{max-width:100%}.container{margin:45px auto;padding:0 5%}.exp-row{margin-bottom:65px}.exp-text{padding:30px 22px}}
+        @media(max-width:700px){nav{padding:12px 9px;gap:12px}nav a{font-size:.64rem}.work-intro{padding-top:45px}.chapter-grid{grid-template-columns:1fr;gap:12px}.work-chapter{margin:10px auto;padding:45px 5%}.exp-text h2{font-size:3rem}}
+        @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
     </style>
 </head>
 <body>
     <nav><a href="index.html">Home</a><a href="work.html">Experience</a><a href="stitched.html">Stitched by Sofia</a><a href="atelier.html">Original Works</a><a href="contact.html">Contact Me</a></nav>
-    <div class="container">
+    <header class="work-intro"><h1>Experience.</h1><p>Creative strategy, entrepreneurship, leadership &amp; the work in between.</p><div class="jump"><a href="#social-layer">Creative work</a><a href="#ventures">Entrepreneurship</a><a href="#milestones">Education &amp; recognition</a></div></header><div class="container">
         <!-- Social Layer -->
-        <div class="exp-row">
+        <div class="exp-row" id="social-layer">
             <div class="exp-text">
-                <h2>Social Layer.</h2>
-                <p>Leading creative strategy and social media content across multiple brands by developing campaign concepts, planning content, interviewing talent, and collaborating with editors to create engaging digital storytelling. Spear-heading efforts to make social media a more positive, healthy, and unfiltered experience.</p>
+                <h2>Social Layer.</h2><p class="role">Creative Strategy Lead · Summer 2026</p>
+                <p>Led creative strategy and social media content across multiple brands by developing campaign concepts, planning content, interviewing talent, and collaborating with editors to create engaging digital storytelling. Spearheaded efforts to make social media a more positive, healthy, and unfiltered experience.</p>
             </div>
-            <img src="sl_collage.jpg" class="exp-collage">
+            <img src="sl_collage.jpg" class="exp-collage" alt="Social Layer campaign collage" loading="lazy">
         </div>
 
         <!-- Lovers -->
         <div class="exp-row">
             <div class="exp-text">
-                <h2>Lovers Counseling</h2>
-                <p>Leading a team as Creative Strategy Lead, I helped transform meaningful mental health conversations into engaging social media through strategic storytelling, educational content, interviews, and brand messaging that made therapy feel more approachable, authentic, and accessible.</p>
+                <h2>Lovers Counseling</h2><p class="role">Digital storytelling &amp; educational content</p>
+                <p>As Creative Strategy Lead, I helped transform meaningful mental health conversations into engaging social media through strategic storytelling, educational content, interviews, and brand messaging that made therapy feel more approachable, authentic, and accessible.</p>
             </div>
-            <img src="lc_collage.jpg" class="exp-collage">
+            <img src="lc_collage.jpg" class="exp-collage" alt="Lovers Counseling campaign collage" loading="lazy">
         </div>
 
         <!-- Executive HQ -->
         <div class="exp-row">
             <div class="exp-text">
-                <h2>Executive Headquarters</h2>
-                <p>Developed founder-focused content strategies that strengthened Executive HQ's personal brand through educational storytelling, interviews, thought leadership, and community-driven social media campaigns. Leading a team of four as the Creative Strategy Lead.</p>
+                <h2>Executive Headquarters</h2><p class="role">Thought leadership &amp; content strategy</p>
+                <p>Developed founder-focused content strategies that strengthened Executive HQ's personal brand through educational storytelling, interviews, thought leadership, and community-driven social media campaigns. Led a team of four as the Creative Strategy Lead.</p>
             </div>
-            <img src="eh_collage.jpg" class="exp-collage">
+            <img src="eh_collage.jpg" class="exp-collage" alt="Executive Headquarters campaign collage" loading="lazy">
         </div>
 
         <!-- TDPT -->
-        <div class="exp-row">
+        <div class="exp-row" id="thera-dynamics">
             <div class="exp-text">
-                <h2>Thera-Dynamics</h2>
-                <p>Developed a comprehensive social media growth strategy for Thera-Dynamics Physical Therapy, including market research, brand positioning, visual identity, content systems, and platform planning. Created a long-term roadmap to build community awareness, patient trust, and digital leadership in Milwaukee.</p>
+                <h2>Thera-Dynamics</h2><p class="role">Social media, brand identity &amp; content planning</p>
+                <p>Developed a comprehensive social media growth strategy for Thera-Dynamics Physical Therapy, including market research, brand positioning, visual identity, content systems, and platform planning. Created a long-term roadmap to build community awareness, patient trust, and digital leadership in Milwaukee.</p><p>My work includes educational carousels, therapist features, short-form videos, and patient-facing content that translates clinical expertise into approachable everyday language.</p>
             </div>
-            <img src="td_collage.jpg" class="exp-collage">
+            <img src="td_collage.jpg" class="exp-collage" alt="Thera-Dynamics campaign collage" loading="lazy">
         </div>
     </div>
+<section class="work-chapter" id="ventures">
+    <h2>Ideas into action.</h2>
+    <div class="chapter-grid">
+        <article><p class="role">Venture creation · University of Colorado Boulder</p><h3>MIRTH</h3><p>Developed a venture concept around connection, creativity and community for young adults. Conducted customer interviews, refined the business model and pitched the concept as a finalist in New Venture Creation.</p></article>
+        <article><p class="role">Founder &amp; designer</p><h3>Stitched by Sofia</h3><p>Built an independent embroidery business from scratch, managing brand identity, product design, photography, customer relationships and order fulfillment.</p><p class="metric">460+ orders · 42 states · 5 countries</p><a href="stitched.html">Explore the brand →</a></article>
+        <article><p class="role">Academic consulting · Business strategy</p><h3>Corporate strategy</h3><p>Worked on a team-based strategy project for a healthcare technology business, researching market opportunities and translating analysis into strategic recommendations.</p></article>
+        <article><p class="role">Experiential marketing &amp; campus engagement</p><h3>Brand partnerships</h3><p>Supported campus and community-facing brand activations, including Viper Experiences and Barry's, bringing people together through creative experiences.</p></article>
+    </div>
+</section>
+<section class="work-chapter milestones" id="milestones">
+    <h2>Education &amp; recognition.</h2>
+    <div class="chapter-grid">
+        <article><p class="role">University of Colorado Boulder</p><h3>Business graduate</h3><p>Studied Entrepreneurship and Strategy, with additional coursework in international business and data analytics. Studied abroad in Barcelona in 2026.</p></article>
+        <article><p class="role">Writing &amp; storytelling</p><h3>Scholastic Art &amp; Writing Awards</h3><p>Recognized for writing about teen mental health during the pandemic. Writing continues to shape the way I approach research, interviewing and storytelling.</p></article>
+        <article><p class="role">Campus leadership · Alpha Phi, Beta Gamma</p><h3>Vice President of Marketing &amp; Vice President of DEI</h3><p>Led initiatives in marketing, community engagement, service and inclusion. Organized programming to foster a more connected campus community.</p></article>
+        <article><p class="role">Campus ambassador</p><h3>The Women's Network</h3><p>Selected as a campus ambassador to support a community of ambitious women through professional development and connection.</p></article>
+        <article><p class="role">Independent creative practice</p><h3>Original art &amp; commissions</h3><p>Explore a collection spanning charcoal, pen, markers, oil pastel and mixed media, including original commissions.</p><a href="atelier.html">Visit the gallery →</a></article>
+    </div>
+    <p class="work-end"><a href="contact.html">Let's connect →</a></p>
+</section>
 </body>
 </html>
